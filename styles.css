@@ -246,7 +246,7 @@ ul, ol { list-style: none; }
 
 /* "All work" keeps the original 3-per-row gallery order */
 .vgrid.vgrid-all { grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.vgrid-all .vitem.is-wide { grid-column: 1 / -1; }
+.vgrid-all .vitem.is-wide { grid-column: span 2; align-self: center; } /* sits beside the last single card so the row stays full */
 .vgrid-all .vplay { width: 38px; height: 38px; margin: -19px 0 0 -19px; }
 .vgrid-all .vplay svg { width: 15px; height: 15px; }
 .vgrid-all .vnum { padding: 3px 7px; font-size: 0.62rem; }
